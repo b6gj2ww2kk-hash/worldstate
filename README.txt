@@ -1,22 +1,23 @@
-WORLDSTATE PWA — DEPLOYMENT
+WORLDSTATE PWA — BUILD 0.2
 
-This is a static Progressive Web App bundle. It needs HTTPS hosting for service-worker/offline support and Add to Home Screen.
+DEPLOY UPDATE TO GITHUB PAGES
+1. Open your existing GitHub repository: worldstate.
+2. Choose Add file > Upload files.
+3. Upload and replace the existing files with the files in this folder:
+   index.html, manifest.webmanifest, sw.js, icon.svg, README.txt.
+4. Commit directly to the main branch.
+5. GitHub Pages should redeploy automatically from main /(root).
+6. Open https://b6gj2ww2kk-hash.github.io/worldstate/ in Safari and refresh.
 
-DEPLOY WITH GITHUB PAGES
-1. Create/sign in to a GitHub account.
-2. Create a new public repository named worldstate.
-3. Upload the contents of this folder (index.html, manifest.webmanifest, sw.js, icon.svg) to the repository root.
-4. In the repository, open Settings > Pages.
-5. Under Build and deployment, select Deploy from a branch, choose main and /(root), then Save.
-6. Wait for GitHub Pages to publish. Your site URL will be shown in Settings > Pages.
+WHAT CHANGED IN BUILD 0.2
+- Added a more structured local simulation engine for employment, business planning, finance, learning, social contact and health actions.
+- Added application history and staged employment logic: applications, follow-ups, interview invitations and conditional simulated outcomes.
+- Added deterministic seeded uncertainty for NPC responses and interview outcomes.
+- Added time progression, skill progression, monthly expense handling and debt consequences when expenses are recorded.
+- Preserved the existing interface and local save. Existing saves are migrated with defaults for new fields.
+- Updated the service-worker cache version so the new build can replace the cached version.
 
-ADD TO IPHONE HOME SCREEN
-1. Open the published HTTPS site in Safari.
-2. Tap Share.
-3. Tap Add to Home Screen.
-4. Enable Open as Web App if shown, then tap Add.
+IMPORTANT LIMITATIONS
+This is a stronger rules-based simulation engine, not yet a connected large-language-model AI. GitHub Pages only hosts static files; it cannot safely hold an AI provider secret or run a private backend. Real AI-generated reasoning and persistent cloud state require a separate backend service and a server-side API key. Do not put an API key in index.html or any public GitHub repository.
 
-GAME LIMITATIONS
-- Current prototype runs locally in the browser and stores progress in localStorage.
-- This does not yet include a remote database, account login, multiplayer, or live AI model integration.
-- Local saves are tied to the browser/device and do not automatically sync across devices.
+The game is fictional. Simulated employment offers, costs and events are not real-world services or guarantees. Progress is saved in this browser on this device.
