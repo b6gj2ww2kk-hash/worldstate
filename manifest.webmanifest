@@ -1,0 +1,20 @@
+{
+  "id": "./",
+  "name": "WORLDSTATE \u2014 Unlimited Life Simulator",
+  "short_name": "WORLDSTATE",
+  "description": "An open-ended modern life and business simulation.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0c100d",
+  "theme_color": "#10130f",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
